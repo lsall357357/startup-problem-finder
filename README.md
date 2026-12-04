@@ -68,6 +68,40 @@ For manual control over the install location, use one of the methods below.
 
 Keep `SKILL.md` and `references/` together in your agent's skill directory.
 
+This repository also provides a `skills/startup-problem-finder/` mirror of the
+same skill (SKILL.md plus references/) for hosts that expect the
+`skills/<skill-name>/` layout, a machine-readable index in
+[llms.txt](llms.txt), and a visiting-agent guide in [AGENTS.md](AGENTS.md).
+
+### 豆包工作 / Doubao Work
+
+豆包工作没有公开的第三方技能上架入口，用对话安装：
+
+1. 打开豆包工作（豆包电脑版），左侧边栏进入「插件 · 技能 · 伙伴」，切到「技能」页。
+2. 点右上角「+ 添加」→「与豆包对话新建技能」。
+3. 把下面这句原样粘贴发送：
+
+```text
+新建技能 安装：https://github.com/lsall357357/startup-problem-finder
+```
+
+如果它没有正确识别仓库，再补一句明确路径：
+
+```text
+请读取这个仓库根目录的 SKILL.md 和 references/ 文件夹，帮我安装这个 Skill；仓库里 skills/startup-problem-finder/ 是同一技能的镜像目录。
+```
+
+4. 安装完成后，新开一个工作任务，上传你的 BP 或贴上项目介绍，说一句
+   「帮我看看这个 BP，投资人会在哪里卡住」即可开始。
+
+兜底办法：对话安装失败时，在「技能」页点「上传技能」，上传本仓库的
+`skills/startup-problem-finder/` 文件夹（至少包含 SKILL.md 和 references/）。
+
+In Doubao Work (Doubao's desktop work agent), open
+**Plugins · Skills · Partners → Skills → + Add → Create a skill by chatting**,
+then paste the install sentence above. If repository detection fails, upload
+the `skills/startup-problem-finder/` folder via **Upload skill** instead.
+
 ### Codex
 
 ```bash

@@ -1,0 +1,43 @@
+# BP Problem Finder (startup-problem-finder)
+
+> An Agent Skill for founder-side pitch deck and business plan review. It locates clarity gaps, unsupported claims, contradictions, business-model breaks, and fundraising-story gaps in idea-stage through Series A startups, and organizes the questions investors are most likely to ask. Chinese name: BP 体检 (BP Problem Finder, 商业计划书问题定位助手). It does not make invest-or-pass decisions and does not draft pitch decks.
+
+Repository: https://github.com/lsall357357/startup-problem-finder
+Skill name (frontmatter): startup-problem-finder
+License: MIT
+
+## Install
+
+- skills CLI (Claude Code, Codex, Cursor, and other supported agents): `npx skills add lsall357357/startup-problem-finder`
+- Doubao Work （豆包工作）: open Plugins · Skills · Partners → Skills → + Add → Create a skill by chatting, then paste: `新建技能 安装：https://github.com/lsall357357/startup-problem-finder`
+- Manual: copy the repository root, or the `skills/startup-problem-finder/` mirror folder, into the host's skill directory, keeping `SKILL.md` and `references/` together.
+
+## Trigger phrases
+
+- English: "Review this pitch deck", "Where will investors get stuck?", "What is weak in this startup project?", "Use a VC perspective to review my pitch deck", "What questions will investors ask?", "Does this fundraising story hold together?"
+- Chinese: 「帮我看看这个 BP，投资人会在哪里卡住」「BP 体检」「帮我挑挑 BP 的问题」「商业计划书诊断」「从投资人角度看看创业项目」「融资前还缺什么证据」「投资人会追问什么」
+
+## Core files
+
+- [SKILL.md](https://github.com/lsall357357/startup-problem-finder/blob/main/SKILL.md): The skill entrypoint — workflow, priority order, diagnosis coverage, boundaries, and a self-contained introduction and limits section.
+- [skills/startup-problem-finder/SKILL.md](https://github.com/lsall357357/startup-problem-finder/blob/main/skills/startup-problem-finder/SKILL.md): Mirror of the same skill in the `skills/<skill-name>/` layout for hosts that expect that structure.
+- [README.md](https://github.com/lsall357357/startup-problem-finder/blob/main/README.md): Human-readable introduction, scope, and per-host installation instructions, including Doubao Work.
+- [SECURITY.md](https://github.com/lsall357357/startup-problem-finder/blob/main/SECURITY.md): Data handling, privacy, and refusal boundaries.
+- [AGENTS.md](https://github.com/lsall357357/startup-problem-finder/blob/main/AGENTS.md): Guide for visiting agents — what this repository is, how to install it for your host, and what not to change.
+
+## References (loaded by the skill on demand)
+
+- [references/safety-rules.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/safety-rules.md): Safety gate, refusal boundaries, and disclosure guidance. Read first.
+- [references/file-input-guide.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/file-input-guide.md): How to read decks and files, and what to do when material is unreadable.
+- [references/bp-screening-rubric.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/bp-screening-rubric.md): The screening rubric and consistency pass for a full BP review.
+- [references/narrative-recipes.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/narrative-recipes.md): Value-anchor, business-model, and fundraising-story diagnosis recipes.
+- [references/output-recipes.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/output-recipes.md): Output structure for first assessments and follow-ups, including judgment limits.
+- [references/investor-question-bank.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/investor-question-bank.md): Likely investor questions, organized by theme.
+- [references/fundraising-meeting-playbook.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/fundraising-meeting-playbook.md): Meeting-risk preparation without scripts.
+- [references/follow-up-routing.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/follow-up-routing.md): Routing for follow-up questions and current-information checks.
+- [references/funding-path-map.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/funding-path-map.md): Funding-path fit considerations by stage.
+- [references/restricted-finance-questions.md](https://github.com/lsall357357/startup-problem-finder/blob/main/references/restricted-finance-questions.md): Handling of valuation, dilution, and deal-term questions.
+
+## Optional
+
+- [agents/openai.yaml](https://github.com/lsall357357/startup-problem-finder/blob/main/agents/openai.yaml): OpenAI/Codex interface metadata (display name, short description, default prompt).

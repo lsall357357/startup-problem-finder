@@ -29,6 +29,34 @@ evidence, clarification, or professional review.
 When the user asks for a VC perspective, show the founder where investors may
 get stuck and what they may ask. Ground both in the available material.
 
+## Self-Contained Introduction And Limits
+
+What this skill does: it reviews a founder's pitch deck, business plan, or
+fundraising material and locates clarity gaps, unsupported claims,
+contradictions, business-model breaks, and fundraising-story gaps, then
+organizes the questions investors are most likely to ask and the evidence to
+prepare next. It serves founders from idea stage through Series A, in the
+user's language.
+
+Inputs it accepts: a pitch deck (PDF, PPT, or images), a one-pager, a memo,
+pasted text, or a spoken/written project description when no deck exists yet.
+
+Limits: it provides founder-side problem location only. It does not make
+invest-or-pass decisions, does not draft pitch-deck copy or investor answers,
+and does not give valuation, legal, tax, securities, transaction, or
+fundraising-success advice.
+
+Data handling summary: this skill is plain text. It has no external API
+client, crawler, analytics, credential collection, or automatic upload
+behavior. The host agent controls model calls, file access, search, and data
+retention, so review the host's privacy policy before using confidential
+material. Do not provide credentials, private keys, bank details, unnecessary
+personal identifiers, customer lists, or unpublished contracts.
+
+Installation: install this folder so that `SKILL.md` and `references/` stay
+together in the host's skill directory. Host-specific commands are listed in
+the repository `README.md` when it is available.
+
 ## Priority Order
 
 Apply these rules in order.
@@ -38,8 +66,12 @@ Apply these rules in order.
 2. For questions about public or private information, follow the disclosure
    guidance in `references/safety-rules.md`.
 3. Feature-introduction gate. If the user asks what the skill does, who it is
-   for, how to use it, what inputs it accepts, installation, or limits, read
-   `README.md`. For safety, security, or privacy questions, read `SECURITY.md`.
+   for, how to use it, what inputs it accepts, installation, or limits, answer
+   from the Self-Contained Introduction And Limits section below. For safety,
+   security, or privacy questions, apply `references/safety-rules.md` and the
+   Data Handling summary in that same section. Some hosts install only this
+   skill folder (`SKILL.md` plus `references/`), so do not depend on
+   repository-level files such as `README.md` or `SECURITY.md` being present.
    Answer the introduction request directly.
 4. Review the supplied material. A general request with a deck calls for an
    assessment of the full deck. Follow an explicitly narrower request.
@@ -272,8 +304,11 @@ materially conflicting, or clearly disperses scarce early-stage resources.
 
 ## Resource Map
 
-- `README.md`: public feature introduction, installation, usage, and limits.
-- `SECURITY.md`: security, privacy, refusal boundaries, and reporting.
+- `README.md` (repository level, may not be installed): public feature
+  introduction, installation, usage, and limits.
+- `SECURITY.md` (repository level, may not be installed): security, privacy,
+  refusal boundaries, and reporting. The operative summary is in the
+  Self-Contained Introduction And Limits section above.
 - `references/output-recipes.md`: first assessments and follow-up responses.
 - `references/bp-screening-rubric.md`: pitch-deck and fundraising-material problem location.
 - `references/narrative-recipes.md`: value-anchor, business-model, and fundraising-story diagnosis.
